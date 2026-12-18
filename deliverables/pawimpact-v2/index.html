@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-OJ/tQkXi1d/Ixz9DHlPbB5jpJtFSHccahMVtTG67Xas='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>PawImpact · Foster fund</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f8f3;color:#163f36;font:16px/1.5 system-ui,sans-serif}main,header,footer{width:min(1140px,92%);margin:auto}header,.line,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px}header{padding:22px 0}strong{font-size:24px;letter-spacing:-1px}button,a,select{cursor:pointer;color:inherit;font:inherit;text-decoration:none}button,a.cta,select{border:1px solid #c7d1c6;background:transparent;border-radius:40px;padding:11px 20px;font-weight:600}button:hover,a.cta:hover{box-shadow:0 3px 8px #14362820}a.cta,.primary,button[aria-pressed=true]{background:#153f36;color:#fff;border-color:#153f36}nav a{font-weight:600}.brand{display:flex;gap:10px;align-items:center}.mark{width:33px;fill:#e98853}.hero{display:grid;grid-template-columns:1.1fr 1fr;background:#e7eddb;border-radius:30px;overflow:hidden}.intro{padding:clamp(24px,5vw,70px);align-self:center}.eyebrow{letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:750}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.045em;margin:15px 0}h1{font-size:clamp(44px,6vw,84px)}em{color:#9d491d}h2{font-size:clamp(34px,4vw,50px)}h3{font-size:34px;margin:0}.intro p{max-width:370px;font-size:18px;margin:20px 0 30px}.hero img{width:100%;height:100%;object-fit:cover}.hero figure{margin:0;position:relative;min-height:300px}.hero figcaption{position:absolute;bottom:22px;left:22px;background:#ffedb8;border-radius:20px;padding:6px 15px;font-weight:600}.actions{flex-wrap:wrap;justify-content:start}.line{flex-wrap:wrap}section#pets{padding:52px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:20px}article{overflow:hidden;background:white;border:1px solid #dddeda;border-radius:22px}article img{width:100%;aspect-ratio:1.35;object-fit:cover;display:block}article>div{padding:22px}article p{min-height:48px}.save{font-size:22px;padding:4px 12px}.tag{font-size:14px;color:#52655e}footer{padding:22px 0;border-top:1px solid #ccd5c9;color:#536861;font-size:14px}dialog{max-width:min(92vw,470px);color:inherit;border:0;border-radius:25px;padding:30px;background:#fafaf6}dialog::backdrop{background:#09281f99}label{display:block;margin:20px 0}select{width:100%;margin-top:6px;background:white}#status{margin-top:14px}.grid:empty{display:none}button:focus-visible,a:focus-visible{outline:3px solid #ce672c;outline-offset:3px}
+@media(max-width:740px){.grid,.hero{grid-template-columns:1fr}.hero figure{height:320px}.intro p{font-size:16px}.grid{gap:16px}nav a{display:none}header{padding:16px 0}strong{font-size:21px}button,a.cta{padding:10px 15px;font-size:14px}.hero{border-radius:22px}section#pets{padding:26px 0}.actions{gap:8px}article p{min-height:0}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}article img{transition:transform .3s}article:hover img{transform:scale(1.025)}}
+#fund{margin:26px 0 48px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;background:white;border:1px solid #c7d1c6;border-radius:26px;padding:clamp(18px,3vw,38px)}
+#fund h2{margin:8px 0;font-size:clamp(29px,3vw,42px);line-height:1.1}
+#fund form{display:grid;gap:12px}#fund select{background:#f9f8f3;max-width:100%;width:100%}
+#fund small{display:block;color:#48655f}#fund progress{display:block;width:100%;accent-color:#287354;margin:14px 0 6px}
+#fund output{font-weight:650}.giftrow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#fund label{display:grid;gap:4px;font-weight:600;margin:0}
+@media(max-width:740px){#fund{grid-template-columns:1fr;gap:15px}.giftrow{grid-template-columns:1fr}}
+#studio{background:#163f36;color:#fff;border-radius:28px;padding:clamp(22px,4vw,52px);display:grid;gap:32px;grid-template-columns:1fr 1.12fr;align-items:center;margin-bottom:46px}
+#studio h2{font:normal clamp(35px,4vw,55px)/1.04 Georgia,serif;letter-spacing:-1.5px;color:#fff;margin:12px 0}
+#studio p{color:#d6e5dc}#studio .eyebrow{color:#ffd0a7}
+#studio label{display:grid;margin:0;gap:5px;font-weight:600}
+#studio select{color:#163f36;background:#f9f8f3;width:100%;border-radius:15px;min-width:0;padding:10px}
+#preview{padding:20px;background:#fff9ed;border-radius:22px;color:#163f36;min-width:0}
+#preview img{height:250px;object-position:50% 32%;object-fit:cover;width:100%;border-radius:14px}
+#preview h3{font:normal 33px/1.1 Georgia,serif;margin:12px 0}
+#preview p{color:#244e40;margin:10px 0}
+#preview small{color:#5d4b36}
+#fund .insight{font-weight:600;color:#8a401d}
+#studio button{margin-top:14px}
+#preview .primary{width:100%}
+#fund .line{flex-wrap:wrap}#receipt{min-height:3em}
+#previewCopy{white-space:pre-wrap}
+@media(max-width:740px){#studio{grid-template-columns:1fr;gap:18px}#preview img{height:156px}}
+@media(prefers-reduced-motion:no-preference){@keyframes arrive{from{opacity:.36;transform:translateY(8px)}to{opacity:1;transform:none}}#preview.reveal,dialog[open],#cards article{animation:arrive .3s ease-out}}
+:focus-visible{outline:3px solid #cf6228;outline-offset:4px}
+html{scroll-padding-top:20px}
+body{background:#f9f7ef}
+.hero figure img{position:absolute;inset:0}
+.hero figure{min-height:470px}
+.intro{padding:clamp(25px,4vw,55px)}
+.hero h1{font-size:clamp(45px,5.3vw,76px)}
+.hero .intro .primary{color:#163f36;background:#fffdf7;border-color:#bcc9b6}
+.hero figcaption{display:flex;align-items:center;gap:10px;background:#fffaf0eF;padding:9px 16px;border-radius:16px}
+.hero figcaption:before{content:"♥";color:#aa4c24;font-size:21px}
+#fund{gap:clamp(22px,5vw,66px);padding:clamp(20px,3vw,42px);margin-bottom:30px}
+#fund>div,#gift,#studio>div{min-width:0}
+#fund h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(38px,4vw,54px);letter-spacing:-.045em}
+#fund progress{height:9px;border:0;border-radius:8px;overflow:hidden;margin:6px 0;background:#e5ebdf}
+progress::-webkit-progress-bar{background:#e5ebdf}
+progress::-webkit-progress-value{background:#256d50}
+#fraction{font-size:17px;font-weight:750}
+#ledger{display:grid;gap:8px;margin:16px 0 8px}
+#ledger>div{display:grid;align-items:center;grid-template-columns:34px 66px 1fr 67px;gap:9px;font-size:14px;font-weight:600}
+#ledger img{width:34px;height:34px;object-fit:cover;border-radius:50%}
+#ledger div span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.bar{display:flex;background:#eef1e9;border-radius:8px;overflow:hidden;height:9px}
+.bar i{background:#287258}.bar b{background:#ec965c}
+#gift .option{display:flex;gap:10px;align-items:center;padding:13px;background:#f4f2e9;border-radius:16px}
+.option small{font-weight:400}
+#pool{accent-color:#1b674e;width:20px;height:20px;flex:none}
+#allocation{background:#f8eddd;border-radius:16px;padding:15px}
+#targetNote:empty{display:none}
+button:disabled{cursor:default;opacity:.6;box-shadow:none}
+#studio{padding:clamp(22px,3.2vw,50px)}
+#studio textarea{display:block;resize:vertical;max-height:125px;padding:14px;font:inherit;font-weight:400;color:#163f36;background:#fffaf0;border:0;border-radius:14px;width:100%;min-height:74px}
+#studio .noteLine{display:flex;align-items:center;gap:9px;justify-content:space-between;margin:8px 0 15px}
+#studio .noteLine button{margin:0;background:#f6cf96;color:#183e32;flex:none;padding:9px 14px;border:0}
+#suggestion{color:#fbe4ba;overflow-wrap:anywhere}
+#studio h2{font-size:clamp(34px,3.65vw,51px)}
+#studio #preview{box-shadow:0 12px 24px #0c241d42}
+#studio #preview img{object-position:50% 30%}
+#fund small.legend{display:flex;gap:16px}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:3px;background:#287258}
+.legend span+span:before{background:#ec965c}
+#draftState,#receipt{min-height:2em;margin:8px 0}
+#pets{padding-top:20px}
+@media(min-width:741px) and (max-width:940px){.giftrow{grid-template-columns:1fr}section#fund,section#studio{grid-template-columns:1fr 1fr}.hero .actions{gap:6px}}
+@media(max-width:740px){.hero figure{min-height:270px;height:285px}.hero h1{font-size:clamp(42px,11.8vw,62px)}.hero .actions{gap:8px}.hero .actions button,.hero .actions a{font-size:14px;padding:11px 13px}#fund .giftrow{grid-template-columns:1fr 1fr}#fund select{padding:10px;min-width:0;width:100%}#ledger>div{grid-template-columns:30px 56px 1fr 62px;gap:6px}#fund .option{font-size:14px}#studio .noteLine{flex-wrap:wrap}#studio #preview img{height:190px}#studio #preview{padding:15px}.brand{gap:4px}header{gap:6px}.intro p{margin-bottom:17px}}
+@media(prefers-reduced-motion:no-preference){.bar b{transform-origin:left;animation:previewGift .36s ease-out}.hero .intro{animation:arrive .45s ease-out}button,.cta{transition:transform .18s,box-shadow .18s}button:active,.cta:active{transform:scale(.97)}@keyframes previewGift{from{transform:scaleX(0)}to{transform:scaleX(1)}}}
+</style></head>
+<body><header><a href="#" class="brand"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="6" cy="16" rx="4" ry="6"/><ellipse cx="15" cy="8" rx="4" ry="6"/><ellipse cx="26" cy="8" rx="4" ry="6"/><ellipse cx="35" cy="16" rx="4" ry="6"/><path d="M8 27Q20 6 32 27 Q38 40 22 35 Q20 34 18 35 Q2 40 8 27"/></svg><strong>PawImpact</strong></a>
+<nav><a href="#studio">Create a campaign</a><a href="#pets">Meet the pets</a><button id="saved" aria-pressed="false">Saved (0)</button></nav></header>
+<main><section class="hero"><div class="intro"><div class="eyebrow">Foster care · Malaysia · Demo</div><h1>Small gifts.<br><em>Soft landings.</em></h1><p>Turn one small gift into meals, a warm bed or time to play. See exactly where every ringgit goes.</p><div class="actions"><a class="cta" href="#fund">Try a gift →</a><button class="primary" id="match">Find a foster pet</button></div></div>
+<figure><img src="maple.webp" alt="Golden puppy resting on the grass"><figcaption>Meet Maple · 5 months</figcaption></figure></section>
+<section id="fund" aria-label="Gift simulator">
+<div><div class="eyebrow">Community care · Demo fund</div><h2>Share the care</h2>
+<p>Each home has a goal of RM 100. Preview your gift before you confirm. All balances are simulated.</p>
+<div id="ledger"></div><small class="legend"><span>Funded</span><span>Your gift in RM</span></small><progress id="progress" max="500" value="0"></progress><div class="line"><small id="total"></small><span id="fraction"></span></div></div>
+<form id="gift"><div class="giftrow"><label>Support<select id="cause"><option value="any">Any pet</option><option value="dog">Dogs</option><option value="cat">Cats</option></select></label>
+<label>Demo gift<select id="amount"><option value="5">RM 5</option><option value="15" selected>RM 15</option><option value="30">RM 30</option></select></label></div>
+<label class="option"><input type="checkbox" id="pool"><span>Share across homes<small>Give RM 5 at a time to the home furthest from its goal.</small></span></label><small class="insight" id="targetNote"></small><output id="allocation"></output><button class="primary" id="give">Confirm demo gift</button>
+<small id="receipt" role="status">Simulation only. No money moves or personal details are collected.</small><button type="button" id="clear">Reset demo</button></form>
+</section><section id="studio" aria-labelledby="studioTitle">
+<div><div class="eyebrow">For rescuers · Campaign studio</div>
+<h2 id="studioTitle">From a note to an appeal.</h2>
+<p>Describe one need in English. The model runs on this device. Review its suggestion or choose a priority yourself.</p>
+<label>Foster note<textarea id="note" rows="2" maxlength="220" placeholder="We’re running low on kitten food…" autocomplete="off"></textarea></label>
+<div class="noteLine"><small id="suggestion" role="status">Keep names and private details out of notes.</small><button disabled id="apply" type="button">Use suggestion</button></div>
+<div class="giftrow"><label>Foster portrait<select id="subject"></select></label>
+<label>Care priority<select id="need"><option value="meals">Meals</option><option value="bedding">Bedding</option><option value="play">Enrichment</option></select></label></div>
+<button id="saveDraft">Save draft on device</button>
+<p role="status" id="draftState">Private preview · Nothing is published.</p></div>
+<div id="preview"><img id="cover" alt=""><small id="label"></small>
+<h3 id="headline"></h3><p id="previewCopy"></p><small id="insight"></small>
+<button class="primary" id="support">Try a targeted gift</button></div>
+</section><section id="pets"><div class="line"><h2>Meet the foster pets</h2><div class="actions" id="filters"></div></div><div id="status" role="status"></div><div class="grid" id="cards"></div></section>
+</main><footer>Fictional foster profiles and locally generated portraits. Matches use your selected preferences. Saved pets stay on this device. No applications or payments are sent.</footer>
+<dialog id="quiz"><form id="questions"><h2>About your home</h2><label>Which pets can you host?<select id="kind"><option>Either</option><option>Dog</option><option>Cat</option></select></label><label>What’s your daily pace?<select id="pace"><option>Quiet</option><option>Moderate</option><option>Active</option></select></label><div class="actions"><button class="primary">Show matches</button><button type="button" id="closeQuiz">Cancel</button></div></form></dialog>
+<dialog id="profile"><h2 id="who"></h2><p id="notes"></p><button id="closeProfile">Close</button></dialog>
+<script src="care.js"></script>
+<script src="vision.js"></script>
+<script>
+const pets=[
+ ['Maple','Dog','Moderate','5 months','Short walks, patient training and plenty of play breaks.','Plan for frequent outdoor breaks and a puppy-safe space. Ask the shelter about vaccinations and training support.'],
+ ['Olive','Cat','Quiet','3 years','A blanket burrower who loves a peaceful windowsill.','Set up a quiet room with a hiding spot. Keep food and water away from the litter box.'],
+ ['Juniper','Cat','Moderate','6 months','A playful explorer looking for a sunny window.','Provide a secure room and a climbing post.'],
+ ['Sunny','Dog','Moderate','4 years','A gentle companion who follows every new scent.','Keep a secure lead nearby for outdoor breaks.'],
+ ['Bean','Dog','Active','2 years','A bright walking buddy with a soft spot for puzzle toys.','Allow time for daily exercise and enrichment. Ask about leash skills before planning your first walk.']
+];
+function readValue(key,fallback){
+ try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}
+}
+function storeValue(key,value){
+ try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}
+}
+const faves=readValue("pawimpact.v2",[]);
+let favorites=new Set(Array.isArray(faves)?faves.filter(n=>pets.some(([p])=>p===n)):[]),filter='All',only=false,energy='';
+const el=id=>document.getElementById(id);
+function render(){
+ el('saved').textContent='Saved ('+favorites.size+')';el('saved').setAttribute('aria-pressed',only);
+ el('filters').innerHTML=['All','Dog','Cat'].map(k=>'<button aria-pressed="'+(filter===k&&!only)+'" data-filter="'+k+'">'+(k==='All'?k:k+'s')+'</button>').join('');
+ let list=pets.filter(p=>(filter==='All'||p[1]===filter)&&(!only||favorites.has(p[0]))).sort((a,b)=>Number(b[2]===energy)-Number(a[2]===energy));
+ el('status').textContent=!list.length?'No saved pets yet. Tap a heart to save a profile.':only?'Your saved pets':energy?'Showing '+filter.toLowerCase()+' matches, with your preferred pace first.':'';
+ el('cards').innerHTML=list.map(([name,type,activity,age,desc])=>'<article><img src="'+name.toLowerCase()+'.webp" alt="'+name+'"><div><div class="line"><h3>'+name+'</h3><button class="save" data-save="'+name+'" aria-label="Save '+name+'" aria-pressed="'+favorites.has(name)+'">'+(favorites.has(name)?'♥':'♡')+'</button></div><span class="tag">'+type+' · '+age+' · '+activity+(energy===activity?' · Pace match':'')+'</span><p>'+desc+'</p><button data-profile="'+name+'">Care needs →</button></div></article>').join('');
+}
+el('closeQuiz').onclick=()=>el('quiz').close();
+el('closeProfile').onclick=()=>el('profile').close();
+el('match').onclick=()=>quiz.showModal();
+el('questions').onsubmit=e=>{e.preventDefault();filter=kind.value==='Either'?'All':kind.value;energy=pace.value;only=false;quiz.close();render();location.hash='pets'};
+el('saved').onclick=()=>{only=!only;energy='';filter='All';render();el('pets').scrollIntoView()};
+document.addEventListener('click',e=>{const d=e.target.dataset;
+ if(d.filter){filter=d.filter;only=false;energy='';render()}
+ if(d.save){favorites.has(d.save)?favorites.delete(d.save):favorites.add(d.save);storeValue('pawimpact.v2',[...favorites]);render()}
+ if(d.profile){el('who').textContent=d.profile;el('notes').textContent=pets.find(p=>p[0]===d.profile)[5];profile.showModal()}
+});render();
+const initial={Maple:60,Olive:25,Bean:35,Juniper:10,Sunny:50};
+const prior=readValue("paw.fund",{});
+let balances=Object.fromEntries(Object.entries(initial).map(([name,b])=>{
+ const x=prior[name];return [name,Number.isInteger(x)&&x>=b&&x<=100&&x%5===0?x:b]
+}));
+let target=null;
+const subject=el("subject"),need=el("need");
+const labels={meals:{dog:"puppy and dog food",cat:"cat food"},bedding:{dog:"a washable dog bed",cat:"a soft cat blanket"},play:{dog:"food puzzles",cat:"a scratching mat"}};
+for(const [name] of pets)subject.add(new Option(name,name));
+const savedDraft=readValue("paw.draft",null);
+if(savedDraft&&pets.some(p=>p[0]===savedDraft.name)&&Object.hasOwn(labels,savedDraft.need)){
+ subject.value=savedDraft.name;need.value=savedDraft.need;
+ el("draftState").textContent="Saved draft restored on this device."
+}
+function preview(){
+ const name=subject.value, tag=vision[name.toLowerCase()]?.species;
+ const type=pets.find(p=>p[0]===name)[1].toLowerCase();
+ const safe=tag===type, remaining=100-balances[name];
+ el("cover").src=name.toLowerCase()+".webp";el("cover").alt=name;
+ el("label").textContent=safe?"Photo check · "+tag+" · matches foster record":"Photo needs review";
+ el("headline").textContent=name+"’s "+need.selectedOptions[0].textContent.toLowerCase()+" fund";
+ el("previewCopy").textContent=!safe?"Check this portrait before creating a campaign.":remaining?
+   "Help "+name+"’s foster family provide "+labels[need.value][tag]+". We have RM "+balances[name]+" of RM 100 in this demo. Another RM "+remaining+" would close the gap.":"This demo fund has reached its goal.";
+ el("insight").textContent=safe&&remaining?"To reach the goal · "+[remaining>=15?Math.floor(remaining/15)+" × RM 15":"",remaining%15?(remaining%15)/5+" × RM 5":""].filter(Boolean).join(" + "):"";
+ el("support").disabled=!safe||!remaining;el("saveDraft").disabled=!safe;
+}
+function changeDraft(){
+ el("draftState").textContent="Unsaved draft · Only you can see it.";
+ el("preview").classList.remove("reveal");void el("preview").offsetWidth;
+ el("preview").classList.add("reveal");preview()
+}
+subject.onchange=need.onchange=changeDraft;
+el("saveDraft").onclick=()=>{
+ if(!storeValue("paw.draft",{name:subject.value,need:need.value})){el("draftState").textContent="Storage unavailable. Your draft is open for this visit.";return}
+ el("draftState").textContent="Draft saved on this device. Nothing published."
+};
+el("support").onclick=()=>{
+ target=subject.value;el("cause").value=vision[target.toLowerCase()].species;
+ el("pool").checked=false;el("amount").value=balances[target]>85?"5":"15";plan();
+ el("fund").scrollIntoView();el("amount").focus({preventScroll:true})
+};
+function classify(note){
+ const {weights,stop}=careModel;
+ const features=[...new Set(note.toLowerCase().match(/[a-z]+/g)||[])].filter(w=>!stop.includes(w)&&Object.hasOwn(weights.meals,w));
+ const ranks=Object.keys(weights).map(k=>[k,features.reduce((a,t)=>a+weights[k][t],0)]).sort((a,b)=>b[1]-a[1]);
+ return {key:features.length&&ranks[0][1]-ranks[1][1]>=.55?ranks[0][0]:"review",features}
+}
+function suggest(){
+ const {key,features}=classify(el("note").value);
+ const unsure=key==="review";
+ el("apply").disabled=unsure;
+ el("suggestion").textContent=!el("note").value.trim()?"Type a few words for a private suggestion.":unsure?"Please choose a priority manually. The wording is unclear.":"Suggested care · "+({meals:"Meals",bedding:"Bedding",play:"Enrichment"})[key]+"  /  "+features.slice(0,4).join(" + ");
+ return key
+}
+el("note").oninput=suggest;
+el("apply").onclick=()=>{
+ const key=suggest();if(key==="review")return;
+ need.value=key;changeDraft();
+ el("draftState").textContent="Suggestion applied. Check the draft before saving."
+};
+function distribute(amount,species,pool){
+ const shares={},trial={...balances};
+ const portion=pool?5:amount;
+ if(![5,15,30].includes(amount))return {};
+ for(let i=0;i<amount;i+=portion){
+  const choice=pets.filter(([name,type])=>{
+   const tag=vision[name.toLowerCase()]?.species;
+   return (!target||name===target)&&tag===type.toLowerCase()&&(species==='any'||species===tag)&&trial[name]+portion<=100
+  }).sort((a,b)=>trial[a[0]]-trial[b[0]])[0];
+  if(!choice)return {};
+  const name=choice[0];trial[name]+=portion;shares[name]=(shares[name]||0)+portion
+ }
+ return shares
+}
+function plan(){
+ preview();
+ el("targetNote").textContent=target?"Supporting "+target+" · Change the group to rematch.":"";
+ el("pool").disabled=!!target;
+ const species=el("cause").value, amount=Number(el("amount").value);
+ const shares=distribute(amount,species,el("pool").checked&&!target);
+ const names=Object.keys(shares);
+ const total=Object.values(balances).reduce((a,b)=>a+b,0);
+ el('progress').value=total;el('total').textContent='RM '+total+' of RM 500 simulated · 5 foster homes';
+ el("fraction").textContent=Math.round(total/5)+"%";
+ el("ledger").replaceChildren(...pets.map(([name])=>{
+  const row=document.createElement("div");
+  const img=document.createElement("img");img.alt="";img.src=name.toLowerCase()+".webp";
+  const label=document.createElement("span");label.textContent=name;
+  const track=document.createElement("span");track.className="bar";
+  const paid=document.createElement("i");paid.style.width=balances[name]+"%";
+  const pending=document.createElement("b");pending.style.width=(shares[name]||0)+"%";
+  track.append(paid,pending);
+  const sum=document.createElement("span");sum.textContent=balances[name]+(shares[name]?" + "+shares[name]:"");
+  row.append(img,label,track,sum);return row
+ }));
+ el('allocation').textContent=names.length?names.map(n=>"RM "+shares[n]+" for "+n+" · RM "+(100-balances[n]-shares[n])+" left").join(" / "):"No eligible match. Try a smaller gift or a different group.";
+ el('give').disabled=!names.length;
+ return {names,amount,shares}
+}
+el('gift').onchange=e=>{if(e.target.id==="cause")target=null;plan()};
+let confirming=false;
+el('gift').onsubmit=e=>{
+ e.preventDefault();if(confirming)return;
+ const {names,amount,shares}=plan(); if(!names.length)return;
+ confirming=true;
+ for(const n of names)balances[n]+=shares[n];
+ storeValue('paw.fund',balances);
+ el('receipt').textContent='Last demo receipt · RM '+amount+' allocated to '+names.join(", ")+'. No payment taken.';
+ plan();
+ el('give').disabled=true;
+ setTimeout(()=>{confirming=false;plan()},550);
+};
+el('clear').onclick=()=>{target=null;balances={...initial};storeValue('paw.fund',balances);el("pool").checked=false;el('receipt').textContent='Simulation reset. No payment taken.';plan()};
+plan();
+</script></body></html>
